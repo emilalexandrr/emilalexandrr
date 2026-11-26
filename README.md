@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/profile-banner.svg" width="1200" alt="LOIME wordmark on a deep indigo field">
+  <img src="https://raw.githubusercontent.com/emilalexandrr/emilalexandrr/2c434745717047be9c2de2e92b7a2d7ceba0456f/assets/profile-banner.svg" width="1200" alt="LOIME wordmark on a deep indigo field">
 </p>
 
 <h1 align="center">It learns you. It stays yours.</h1>

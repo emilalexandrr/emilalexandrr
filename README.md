@@ -1,16 +1,15 @@
-## Hi there 👋
+<p align="center">
+  <img src="assets/profile-banner.svg" width="1200" alt="LOIME">
+</p>
 
-<!--
-**emilalexandrr/emilalexandrr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">It learns you. It stays yours.</h1>
 
-Here are some ideas to get you started:
+<p align="center">Independent research and development by Emil Mattsson.</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <a href="https://loime.co/en">Visit loime.co</a>
+  &nbsp;·&nbsp;
+  <a href="mailto:hello@loime.co">Contact</a>
+</p>
+
+<p align="center"><sub>The source repository is private.</sub></p>
